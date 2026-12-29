@@ -1,0 +1,14 @@
+# Day 2 — IDE, runtime and Git verification
+- IDE name and version (Help → About): Visual Studio Code `1.151.1` (`5333c1dd678257d8b3d71cbd683e0923ad2d3d0d`, x64)
+- Python runtime version: `Python 3.12.10` (`C:\Users\rpnis\AppData\Local\Programs\Python\Python312\python.exe`), `pip 25.0.1`
+- Git version: `git version 2.55.0.windows.4`
+- Python script executed successfully? Include actual result: Yes — `environment_check.py` ran with exit code `0` and output:
+  - `CHALLENGE 22 — DEVELOPMENT ENVIRONMENT CHECK`
+  - `Python runtime: 3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]`
+  - `Executable: C:\Users\rpnis\AppData\Local\Programs\Python\Python312\python.exe`
+  - `Operating system: Windows-11-10.0.26300-SP0`
+  - `pip: 25.0.1`
+- What is an IDE? An Integrated Development Environment (IDE) like VS Code combines a code editor, integrated terminal, debugger, and version-control tools in one application.
+- What is a runtime? A runtime (such as the CPython 3.12.10 interpreter) is the execution environment that compiles/interprets and runs program code on the operating system.
+- What is version control? Version control (such as Git) tracks file changes over time with commits, branches, and remote history so code can be audited, restored, and collaborated on safely.
+- Any setup issue and resolution: Both Python 3.12.10 and Python 3.15.3 are installed; `.vscode/settings.json` explicitly binds `python.defaultInterpreterPath` to Python 3.12.10 for consistent execution.

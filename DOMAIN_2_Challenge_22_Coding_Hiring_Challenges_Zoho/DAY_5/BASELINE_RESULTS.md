@@ -1,0 +1,22 @@
+# Challenge 22 — Week 1 baseline results
+- Student name: Iniya K
+- Date: 2026-12-29
+- IDE and version: Visual Studio Code `1.151.1` (`5333c1dd678257d8b3d71cbd683e0923ad2d3d0d`, x64)
+- Python runtime version: `Python 3.12.10` (`C:\Users\rpnis\AppData\Local\Programs\Python\Python312\python.exe`), `pip 25.0.1`
+- Git version: `git version 2.55.0.windows.4`
+- Day 1 baseline observations:
+  - `programming_baseline.py` (inputs `25`, `10`): `Addition: 35`, `Subtraction: 15`, `Multiplication: 250`, `First number is greater`.
+  - `logic_baseline.py` (tested `15`, `9`, `10`, `7`): `15` -> `Divisible by both 3 and 5`; `9` -> `Divisible by 3 only`; `10` -> `Divisible by 5 only`; `7` -> `Not divisible by 3 or 5`.
+- Day 3 skills demonstrated:
+  - `variables.py`: `Student: Iniya K`, `Course: AI and Data Science`, `Year: 2`.
+  - `data_types.py`: verified 8 core Python types (`int`, `float`, `str`, `bool`, `list`, `tuple`, `set`, `dict`).
+  - `input_output.py`: interactive input/output (`Name: Iniya K`, `Learning target: Data Structures and Loops`).
+- Day 4 five exercises and actual results:
+  - `even_odd.py`: `18` -> `Even`; `11` -> `Odd`.
+  - `largest_number.py`: `14, 29, 21` -> `Largest: 29`.
+  - `multiplication_table.py`: `6` -> `6 x 1 = 6` through `6 x 10 = 60`.
+  - `sum_of_numbers.py`: count `3` (`10`, `20.5`, `14.5`) -> `Sum: 45.0`.
+  - `factorial.py`: `5` -> `Factorial: 120`; `0` -> `Factorial: 1`; `-2` -> `Factorial is not defined for negative integers`.
+- GitHub repository URL: `BLOCKED — Pending user approval / GitHub repository URL (local repository initialized on branch main)`
+- Commit ID / commit message: Local branch `main` commit `"Complete Week 1 challenge activities"` (see `D5_03_git_commit_log.png`).
+- Debugging and reflection: Replaced `"Your Name"` placeholder in `DAY_3/variables.py` with `"Iniya K"`, validated all conditional/loop edge cases (`0` and `-2` in `factorial.py`, all 4 branches in `logic_baseline.py`), and verified Python 3.12.10 + Git local workflow. Remote push deferred pending explicit user approval before modifying external GitHub resources.
